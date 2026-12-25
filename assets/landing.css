@@ -195,6 +195,7 @@ footer {
 .bp-hero h1 { font-size: clamp(38px, 6.4vw, 76px); line-height: 1.03; letter-spacing: -0.035em; margin: 0 0 18px; }
 .bp-hero .lead { max-width: 720px; margin-inline: auto; }
 .bp-hero .dl, .cta .dl { justify-content: center; }
+.risk { color: var(--muted); font-size: 14px; line-height: 1.45; max-width: 640px; margin: 12px auto 0; }
 .stage { position: relative; max-width: 1040px; margin: 64px auto 0; padding-inline-end: 9%; animation: rise 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) 0.15s both; isolation: isolate; }
 .stage::before {
   content: "";
